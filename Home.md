@@ -9,5 +9,5 @@
 [MarkDowns Øvelse 6](https://github.com/Ditjo/Studieteknik/blob/main/MarkDowns%20%C3%98velse%206.png)  
 [MarkDowns Øvelse 7](https://github.com/Ditjo/Studieteknik/blob/main/MarkDowns%20%C3%98velse%207.png)
 
-[To-do list](https://github.com/Ditjo/Studieteknik/projects/1)
+[To-do list](https://github.com/Ditjo/Studieteknik/projects/1)  
 [Planlægning af projekter](https://github.com/Ditjo/Studieteknik/wiki/Planl%C3%A6gning-af-Projekter)
