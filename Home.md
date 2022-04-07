@@ -16,3 +16,4 @@
 
 [To-do list](https://github.com/Ditjo/Studieteknik/projects/1)  
 [Planlægning af projekter](https://github.com/Ditjo/Studieteknik/wiki/Planl%C3%A6gning-af-Projekter)
+[User Case](https://github.com/Ditjo/Studieteknik/wiki/User-Case)
